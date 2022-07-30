@@ -30,9 +30,13 @@ https://download.java.net/java/GA/jdk11/9/GPL/openjdk-11.0.2_windows-x64_bin.zip
 
 Под разделом «Системные переменные» нажать «Создать»
 ![image](https://user-images.githubusercontent.com/106319469/181937640-75024eb1-4fde-41a8-8de8-19d1ab429f76.png)
+
 В поле «Имя переменной» ввести JAVA_HOME
-В поле «Значение переменной» ввести путь к папке в которой установлена Java (напирмер C:\Program Files\Java\jdk-11.0.2, если она была у вас туда установлена)
+В поле «Значение переменной» ввести путь к папке в которой установлена Java (например C:\Program Files\Java\jdk-11.0.2, если она была у вас туда установлена)
 Нажать «OK»
+![image](https://user-images.githubusercontent.com/106319469/181938646-93c6bc29-7377-42c5-a857-f18803f28615.png)
+![image](https://user-images.githubusercontent.com/106319469/181938935-2f7da9aa-3613-4dff-bbec-335b221ce393.png)
+
 
 
 Перезагрузите компьютер, чтобы изменения вступили в силу;
