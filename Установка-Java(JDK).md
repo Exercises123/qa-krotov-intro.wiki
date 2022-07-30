@@ -9,6 +9,7 @@
 В противном случае рекомендуется поставить 11 версию Java. Для этого необходимо скачать файл по [ссылке](https://www.oracle.com/ru/java/technologies/javase/jdk11-archive-downloads.html).
 
 Для скачивания потребуется логин или регистрация на сайте Oracle. Если лень регистрироваться, можно скопировать реквизиты доступа [на этом полезном сайте](http://bugmenot.com/view/oracle.com).
+![image](https://user-images.githubusercontent.com/106319469/181936415-06cdafdd-056d-4e54-8b7a-251915b4ecfa.png)
 
 Установить JDK и скопировать путь папки.
 
