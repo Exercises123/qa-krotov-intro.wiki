@@ -1,5 +1,5 @@
-Welcome to the qa-krotov-intro wiki!
-Windows
+
+Процесс установки на Windows
 
 Сперва следует проверить наличие уже установленной Java.
 
