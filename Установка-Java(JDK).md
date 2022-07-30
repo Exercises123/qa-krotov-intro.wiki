@@ -9,10 +9,10 @@
 
 Скачать Java с официального сайта Oracle [ссылке](https://www.oracle.com/ru/java/technologies/javase/jdk11-archive-downloads.html).
 
-Для скачивания потребуется логин или регистрация на сайте Oracle. 
+Для скачивания потребуется регистрация на сайте Oracle. 
+Также, можно скачать архив по этой ссылке 
+https://download.java.net/java/GA/jdk11/9/GPL/openjdk-11.0.2_windows-x64_bin.zip
 
-
-![image](https://user-images.githubusercontent.com/106319469/181936415-06cdafdd-056d-4e54-8b7a-251915b4ecfa.png)
 
 Установить JDK и скопировать путь папки.
 
