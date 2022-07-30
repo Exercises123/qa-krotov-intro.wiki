@@ -45,10 +45,10 @@ https://download.java.net/java/GA/jdk11/9/GPL/openjdk-11.0.2_windows-x64_bin.zip
 
 Как установить на macOS
 
-Проверить наличие Java: открыть терминал и ввести java --version. Если система отобразила версию Java, например, java version "11.0.13", то переходить к [следующему шагу (установка Gradle)](https://github.com/qa-guru/getting-started/wiki/2.-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Gradle), в противном случае, следовать далее по инструкции;
+Проверить наличие Java: открыть терминал и ввести java --version. Если система отобразила версию Java, например, java version "11.0.13", то переходим к установке Gradle
 
-    Скачать и установить Java: перейти по ссылке [JDK](https://www.oracle.com/ru/java/technologies/javase/jdk11-archive-downloads.html), скачать установщик macOS x64 DMG Installer и установить его;
+Скачать и установить Java: перейти по ссылке [JDK](https://www.oracle.com/ru/java/technologies/javase/jdk11-archive-downloads.html), скачать установщик macOS x64 DMG Installer и установить его;
 
-    Указать переменную среды JAVA_HOME: найти и скопировать путь, по которому установлена Java (как правило, это /Library/Java/JavaVirtualMachines/jdk-версияJava.jdk/Contents/Home), перейти в домашнюю директорию пользователя cd и добавить в файл .zshrc скопированный ранее путь. Редактировать файл можно, например, с помощью nano nano .zshrc. Сохранить изменения и закрыть терминал;
+Указать переменную среды JAVA_HOME: найти и скопировать путь, по которому установлена Java (как правило, это /Library/Java/JavaVirtualMachines/jdk-версияJava.jdk/Contents/Home), перейти в домашнюю директорию пользователя cd и добавить в файл .zshrc скопированный ранее путь. Редактировать файл можно, например, с помощью nano nano .zshrc. Сохранить изменения и закрыть терминал;
 
-    Проверить корректность установки: заново открыть терминал и ввести java --version. Убедиться, что система отображает установленную версию Java;
+Проверить корректность установки: заново открыть терминал и ввести java --version. Убедиться, что система отображает установленную версию Java;
